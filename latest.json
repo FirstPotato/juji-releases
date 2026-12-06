@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "2.0.3-r7",
-  "apkUrl": "https://juji.lemuel.de5.net/releases/download/v110/Juji-2.0.3-v110-release.apk",
-  "sha256": "9c1c0b339da8cd7c208141ca9672ebe60f9f3cd21b386cc6de0ff1799bce5e1f",
-  "changelog": "优化换播放源体验：利用 mpv on_preloaded 钩子零开头直达原进度（单次缓冲不闪片头），并带跨集同长自动回滚保护"
+  "versionCode": 111,
+  "versionName": "2.0.3-r8",
+  "apkUrl": "https://juji.lemuel.de5.net/releases/download/v111/Juji-2.0.3-v111-release.apk",
+  "sha256": "d92958dd0baad00b10fe6a0a95f264c674af29be0beadbed56151805fb196ae5",
+  "changelog": "移除启动时官方公告 NOTICE 弹窗（不再弹出含外链的公告卡片），同时保留零开头换源预载、历史续播、投屏续播回写与云同步"
 }
