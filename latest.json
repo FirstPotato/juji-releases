@@ -1,0 +1,7 @@
+{
+  "versionCode": 109,
+  "versionName": "2.0.3-r6",
+  "apkUrl": "https://juji.lemuel.de5.net/releases/download/v109/Juji-2.0.3-v109-release.apk",
+  "sha256": "980fa097e05f373b7a0ab6618fd5a2ef25744a0f998da592260607e6d047d2ae",
+  "changelog": "历史自动续播、换源保进度、乱序分集缓存、防卸载本地双备+云同步、电视投屏续播与进度回写、内置免密码公开自动更新"
+}
