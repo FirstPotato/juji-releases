@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "2.0.3-r9",
-  "apkUrl": "https://juji.lemuel.de5.net/releases/download/v112/Juji-2.0.3-v112-release.apk",
-  "sha256": "874870484c18f7667d02a1f6180d94186adcb8a6a1253097390d56673decfc0f",
-  "changelog": "修复播完一集自动下一集或手动切集时错误继承上一集进度的问题，确保切新集始终从 00:00 开始；保留历史续播、换源保进度、无启动公告弹窗与云同步"
+  "versionCode": 113,
+  "versionName": "2.0.3-r10",
+  "apkUrl": "https://juji.lemuel.de5.net/releases/download/v113/Juji-2.0.3-v113-release.apk",
+  "sha256": "a399cf16cfad900a9cdf5f20e993976588d3d5fb0339b3d08516e4a5da647a35",
+  "changelog": "1. 精准底层区分换播放源与切集：换源直接从旧进度起播（零开头闪烁、单次缓冲）；2. 修复手动切集与播完自动下一集偶发串进度问题，切集稳定从 00:00 起播；3. 保留去启动公告弹窗、历史续播、投屏回写与无密直跳更新。"
 }
